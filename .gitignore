@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node dependencies, if added later
+node_modules/
+
+# Build/cache files
+.cache/
+dist/
+*.log
+
+# Environment files
+.env
+.env.local
+
+# WordPress uploads should not be inside theme, but ignore just in case
+uploads/
